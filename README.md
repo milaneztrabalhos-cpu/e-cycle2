@@ -126,3 +126,11 @@ e-cycle/
 
 Pontos = peso (kg) × 10. Nível sobe a cada 100 pontos.
 Ajustável em `backend/src/services/entregas.service.js`.
+
+
+## Integrantes
+
+- Gabriel Milanez Américo
+- Kellven Robert da Silva Souza
+- Lucas de Almeida
+- Yuri Rodrigues de Morais
