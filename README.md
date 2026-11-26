@@ -134,3 +134,4 @@ Ajustável em `backend/src/services/entregas.service.js`.
 - Kellven Robert da Silva Souza
 - Lucas de Almeida
 - Yuri Rodrigues de Morais
+- José Carlos Martins
