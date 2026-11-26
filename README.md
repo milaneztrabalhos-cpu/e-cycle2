@@ -133,5 +133,5 @@ Ajustável em `backend/src/services/entregas.service.js`.
 - Gabriel Milanez Américo
 - Kellven Robert da Silva Souza
 - Lucas de Almeida
-- Yuri Rodrigues de Morais
+-Yuri Rodrigues de Morais
 - José Carlos Martins
